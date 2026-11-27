@@ -1,0 +1,2094 @@
+{
+  "dataset_overview": {
+    "raw_rows": 41188,
+    "raw_cols": 20,
+    "cleaned_rows": 41188,
+    "cleaned_cols": 27,
+    "transformed_rows": 41188,
+    "transformed_cols": 48,
+    "null_counts": {
+      "age": 0,
+      "job": 0,
+      "marital": 0,
+      "education": 0,
+      "default": 0,
+      "housing": 0,
+      "loan": 0,
+      "contact": 0,
+      "month": 0,
+      "day_of_week": 0,
+      "campaign": 0,
+      "pdays": 0,
+      "previous": 0,
+      "poutcome": 0,
+      "emp.var.rate": 0,
+      "cons.price.idx": 0,
+      "cons.conf.idx": 0,
+      "euribor3m": 0,
+      "nr.employed": 0,
+      "y": 0
+    },
+    "unknown_counts": {
+      "job": {
+        "count": 330,
+        "pct": 0.8
+      },
+      "marital": {
+        "count": 80,
+        "pct": 0.19
+      },
+      "education": {
+        "count": 1731,
+        "pct": 4.2
+      },
+      "default": {
+        "count": 8597,
+        "pct": 20.87
+      },
+      "housing": {
+        "count": 990,
+        "pct": 2.4
+      },
+      "loan": {
+        "count": 990,
+        "pct": 2.4
+      },
+      "contact": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "month": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "day_of_week": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "poutcome": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "y": {
+        "count": 0,
+        "pct": 0.0
+      }
+    },
+    "exact_duplicate_excess_rows": 1784,
+    "exact_duplicate_involved_rows": 3312,
+    "exact_duplicate_excess_yes": 42,
+    "exact_duplicate_excess_cr_pct": 2.35,
+    "dedup_rows": 39404,
+    "dedup_conversions": 4598,
+    "dedup_conversion_rate_pct": 11.67
+  },
+  "overall_kpis": {
+    "total_contacts": 41188,
+    "total_conversions": 4640,
+    "total_non_conversions": 36548,
+    "conversion_rate_pct": 11.27,
+    "conversion_rate_ci95_pct": [
+      10.96,
+      11.57
+    ],
+    "avg_campaign_calls": 2.57,
+    "median_campaign_calls": 2.0,
+    "avg_age": 40.02,
+    "median_age": 38.0,
+    "avg_euribor3m": 3.621,
+    "median_euribor3m": 4.857,
+    "previously_contacted_count": 1515,
+    "previously_contacted_pct": 3.68
+  },
+  "numeric_profile": {
+    "age": {
+      "count": 41188,
+      "mean": 40.0241,
+      "std": 10.4212,
+      "min": 17.0,
+      "p25": 32.0,
+      "median": 38.0,
+      "p75": 47.0,
+      "max": 98.0,
+      "skewness": 0.7847,
+      "iqr": 15.0,
+      "iqr_lower_fence": 9.5,
+      "iqr_upper_fence": 69.5,
+      "iqr_outlier_count": 469,
+      "iqr_outlier_pct": 1.14
+    },
+    "campaign": {
+      "count": 41188,
+      "mean": 2.5676,
+      "std": 2.77,
+      "min": 1.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 3.0,
+      "max": 56.0,
+      "skewness": 4.7625,
+      "iqr": 2.0,
+      "iqr_lower_fence": -2.0,
+      "iqr_upper_fence": 6.0,
+      "iqr_outlier_count": 2406,
+      "iqr_outlier_pct": 5.84
+    },
+    "pdays": {
+      "count": 41188,
+      "mean": 962.4755,
+      "std": 186.9109,
+      "min": 0.0,
+      "p25": 999.0,
+      "median": 999.0,
+      "p75": 999.0,
+      "max": 999.0,
+      "skewness": -4.9222,
+      "iqr": 0.0,
+      "iqr_lower_fence": 999.0,
+      "iqr_upper_fence": 999.0,
+      "iqr_outlier_count": 1515,
+      "iqr_outlier_pct": 3.68
+    },
+    "previous": {
+      "count": 41188,
+      "mean": 0.173,
+      "std": 0.4949,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "max": 7.0,
+      "skewness": 3.832,
+      "iqr": 0.0,
+      "iqr_lower_fence": 0.0,
+      "iqr_upper_fence": 0.0,
+      "iqr_outlier_count": 5625,
+      "iqr_outlier_pct": 13.66
+    },
+    "emp.var.rate": {
+      "count": 41188,
+      "mean": 0.0819,
+      "std": 1.571,
+      "min": -3.4,
+      "p25": -1.8,
+      "median": 1.1,
+      "p75": 1.4,
+      "max": 1.4,
+      "skewness": -0.7241,
+      "iqr": 3.2,
+      "iqr_lower_fence": -6.6,
+      "iqr_upper_fence": 6.2,
+      "iqr_outlier_count": 0,
+      "iqr_outlier_pct": 0.0
+    },
+    "cons.price.idx": {
+      "count": 41188,
+      "mean": 93.5757,
+      "std": 0.5788,
+      "min": 92.201,
+      "p25": 93.075,
+      "median": 93.749,
+      "p75": 93.994,
+      "max": 94.767,
+      "skewness": -0.2309,
+      "iqr": 0.919,
+      "iqr_lower_fence": 91.6965,
+      "iqr_upper_fence": 95.3725,
+      "iqr_outlier_count": 0,
+      "iqr_outlier_pct": 0.0
+    },
+    "cons.conf.idx": {
+      "count": 41188,
+      "mean": -40.5026,
+      "std": 4.6282,
+      "min": -50.8,
+      "p25": -42.7,
+      "median": -41.8,
+      "p75": -36.4,
+      "max": -26.9,
+      "skewness": 0.3032,
+      "iqr": 6.3,
+      "iqr_lower_fence": -52.15,
+      "iqr_upper_fence": -26.95,
+      "iqr_outlier_count": 447,
+      "iqr_outlier_pct": 1.09
+    },
+    "euribor3m": {
+      "count": 41188,
+      "mean": 3.6213,
+      "std": 1.7344,
+      "min": 0.634,
+      "p25": 1.344,
+      "median": 4.857,
+      "p75": 4.961,
+      "max": 5.045,
+      "skewness": -0.7092,
+      "iqr": 3.617,
+      "iqr_lower_fence": -4.0815,
+      "iqr_upper_fence": 10.3865,
+      "iqr_outlier_count": 0,
+      "iqr_outlier_pct": 0.0
+    },
+    "nr.employed": {
+      "count": 41188,
+      "mean": 5167.0359,
+      "std": 72.2515,
+      "min": 4963.6,
+      "p25": 5099.1,
+      "median": 5191.0,
+      "p75": 5228.1,
+      "max": 5228.1,
+      "skewness": -1.0443,
+      "iqr": 129.0,
+      "iqr_lower_fence": 4905.6,
+      "iqr_upper_fence": 5421.6,
+      "iqr_outlier_count": 0,
+      "iqr_outlier_pct": 0.0
+    }
+  },
+  "pdays_actual_profile": {
+    "count": 1515,
+    "pct_of_total": 3.68,
+    "sentinel_999_count": 39673,
+    "sentinel_999_pct": 96.32,
+    "mean": 6.01,
+    "std": 3.82,
+    "min": 0,
+    "p25": 3.0,
+    "median": 6.0,
+    "p75": 7.0,
+    "max": 27
+  },
+  "segments": {
+    "wave": [
+      {
+        "segment": "Gelombang 1 (Blok 1–7)",
+        "total_contacts": 27690,
+        "conversions": 1339,
+        "non_conversions": 26351,
+        "share_contacts_pct": 67.23,
+        "share_conversions_pct": 28.86,
+        "conversion_rate_pct": 4.84,
+        "lift_vs_overall": 0.43,
+        "ci95_low_pct": 4.59,
+        "ci95_high_pct": 5.09
+      },
+      {
+        "segment": "Gelombang 2 (Blok 8–17)",
+        "total_contacts": 11440,
+        "conversions": 2228,
+        "non_conversions": 9212,
+        "share_contacts_pct": 27.78,
+        "share_conversions_pct": 48.02,
+        "conversion_rate_pct": 19.48,
+        "lift_vs_overall": 1.73,
+        "ci95_low_pct": 18.76,
+        "ci95_high_pct": 20.21
+      },
+      {
+        "segment": "Gelombang 3 (Blok 18–26)",
+        "total_contacts": 2058,
+        "conversions": 1073,
+        "non_conversions": 985,
+        "share_contacts_pct": 5.0,
+        "share_conversions_pct": 23.12,
+        "conversion_rate_pct": 52.14,
+        "lift_vs_overall": 4.63,
+        "ci95_low_pct": 49.98,
+        "ci95_high_pct": 54.29
+      }
+    ],
+    "euribor_regime": [
+      {
+        "segment": "Rendah (< 1.5%)",
+        "total_contacts": 13216,
+        "conversions": 3175,
+        "non_conversions": 10041,
+        "share_contacts_pct": 32.09,
+        "share_conversions_pct": 68.43,
+        "conversion_rate_pct": 24.02,
+        "lift_vs_overall": 2.13,
+        "ci95_low_pct": 23.3,
+        "ci95_high_pct": 24.76
+      },
+      {
+        "segment": "Menengah (1.5%–3.5%)",
+        "total_contacts": 287,
+        "conversions": 127,
+        "non_conversions": 160,
+        "share_contacts_pct": 0.7,
+        "share_conversions_pct": 2.74,
+        "conversion_rate_pct": 44.25,
+        "lift_vs_overall": 3.93,
+        "ci95_low_pct": 38.62,
+        "ci95_high_pct": 50.04
+      },
+      {
+        "segment": "Tinggi (> 3.5%)",
+        "total_contacts": 27685,
+        "conversions": 1338,
+        "non_conversions": 26347,
+        "share_contacts_pct": 67.22,
+        "share_conversions_pct": 28.84,
+        "conversion_rate_pct": 4.83,
+        "lift_vs_overall": 0.43,
+        "ci95_low_pct": 4.59,
+        "ci95_high_pct": 5.09
+      }
+    ],
+    "emp_var_regime": [
+      {
+        "segment": "Kontraksi (<= -1.5)",
+        "total_contacts": 12863,
+        "conversions": 3000,
+        "non_conversions": 9863,
+        "share_contacts_pct": 31.23,
+        "share_conversions_pct": 64.66,
+        "conversion_rate_pct": 23.32,
+        "lift_vs_overall": 2.07,
+        "ci95_low_pct": 22.6,
+        "ci95_high_pct": 24.06
+      },
+      {
+        "segment": "Netral (-1.4 s.d. 0.5)",
+        "total_contacts": 4328,
+        "conversions": 534,
+        "non_conversions": 3794,
+        "share_contacts_pct": 10.51,
+        "share_conversions_pct": 11.51,
+        "conversion_rate_pct": 12.34,
+        "lift_vs_overall": 1.1,
+        "ci95_low_pct": 11.39,
+        "ci95_high_pct": 13.35
+      },
+      {
+        "segment": "Ekspansi (> 0.5)",
+        "total_contacts": 23997,
+        "conversions": 1106,
+        "non_conversions": 22891,
+        "share_contacts_pct": 58.26,
+        "share_conversions_pct": 23.84,
+        "conversion_rate_pct": 4.61,
+        "lift_vs_overall": 0.41,
+        "ci95_low_pct": 4.35,
+        "ci95_high_pct": 4.88
+      }
+    ],
+    "poutcome": [
+      {
+        "segment": "Sukses Sebelumnya (Success)",
+        "total_contacts": 1373,
+        "conversions": 894,
+        "non_conversions": 479,
+        "share_contacts_pct": 3.33,
+        "share_conversions_pct": 19.27,
+        "conversion_rate_pct": 65.11,
+        "lift_vs_overall": 5.78,
+        "ci95_low_pct": 62.55,
+        "ci95_high_pct": 67.59
+      },
+      {
+        "segment": "Gagal Sebelumnya (Failure)",
+        "total_contacts": 4252,
+        "conversions": 605,
+        "non_conversions": 3647,
+        "share_contacts_pct": 10.32,
+        "share_conversions_pct": 13.04,
+        "conversion_rate_pct": 14.23,
+        "lift_vs_overall": 1.26,
+        "ci95_low_pct": 13.21,
+        "ci95_high_pct": 15.31
+      },
+      {
+        "segment": "Belum Pernah (Nonexistent)",
+        "total_contacts": 35563,
+        "conversions": 3141,
+        "non_conversions": 32422,
+        "share_contacts_pct": 86.34,
+        "share_conversions_pct": 67.69,
+        "conversion_rate_pct": 8.83,
+        "lift_vs_overall": 0.78,
+        "ci95_low_pct": 8.54,
+        "ci95_high_pct": 9.13
+      }
+    ],
+    "contact": [
+      {
+        "segment": "Seluler (Cellular)",
+        "total_contacts": 26144,
+        "conversions": 3853,
+        "non_conversions": 22291,
+        "share_contacts_pct": 63.47,
+        "share_conversions_pct": 83.04,
+        "conversion_rate_pct": 14.74,
+        "lift_vs_overall": 1.31,
+        "ci95_low_pct": 14.31,
+        "ci95_high_pct": 15.17
+      },
+      {
+        "segment": "Telepon Tetap (Telephone)",
+        "total_contacts": 15044,
+        "conversions": 787,
+        "non_conversions": 14257,
+        "share_contacts_pct": 36.53,
+        "share_conversions_pct": 16.96,
+        "conversion_rate_pct": 5.23,
+        "lift_vs_overall": 0.46,
+        "ci95_low_pct": 4.89,
+        "ci95_high_pct": 5.6
+      }
+    ],
+    "month": [
+      {
+        "segment": "Mar",
+        "total_contacts": 546,
+        "conversions": 276,
+        "non_conversions": 270,
+        "share_contacts_pct": 1.33,
+        "share_conversions_pct": 5.95,
+        "conversion_rate_pct": 50.55,
+        "lift_vs_overall": 4.49,
+        "ci95_low_pct": 46.37,
+        "ci95_high_pct": 54.72
+      },
+      {
+        "segment": "Apr",
+        "total_contacts": 2632,
+        "conversions": 539,
+        "non_conversions": 2093,
+        "share_contacts_pct": 6.39,
+        "share_conversions_pct": 11.62,
+        "conversion_rate_pct": 20.48,
+        "lift_vs_overall": 1.82,
+        "ci95_low_pct": 18.98,
+        "ci95_high_pct": 22.06
+      },
+      {
+        "segment": "Mei",
+        "total_contacts": 13769,
+        "conversions": 886,
+        "non_conversions": 12883,
+        "share_contacts_pct": 33.43,
+        "share_conversions_pct": 19.09,
+        "conversion_rate_pct": 6.43,
+        "lift_vs_overall": 0.57,
+        "ci95_low_pct": 6.04,
+        "ci95_high_pct": 6.86
+      },
+      {
+        "segment": "Jun",
+        "total_contacts": 5318,
+        "conversions": 559,
+        "non_conversions": 4759,
+        "share_contacts_pct": 12.91,
+        "share_conversions_pct": 12.05,
+        "conversion_rate_pct": 10.51,
+        "lift_vs_overall": 0.93,
+        "ci95_low_pct": 9.72,
+        "ci95_high_pct": 11.36
+      },
+      {
+        "segment": "Jul",
+        "total_contacts": 7174,
+        "conversions": 649,
+        "non_conversions": 6525,
+        "share_contacts_pct": 17.42,
+        "share_conversions_pct": 13.99,
+        "conversion_rate_pct": 9.05,
+        "lift_vs_overall": 0.8,
+        "ci95_low_pct": 8.4,
+        "ci95_high_pct": 9.73
+      },
+      {
+        "segment": "Agu",
+        "total_contacts": 6178,
+        "conversions": 655,
+        "non_conversions": 5523,
+        "share_contacts_pct": 15.0,
+        "share_conversions_pct": 14.12,
+        "conversion_rate_pct": 10.6,
+        "lift_vs_overall": 0.94,
+        "ci95_low_pct": 9.86,
+        "ci95_high_pct": 11.39
+      },
+      {
+        "segment": "Sep",
+        "total_contacts": 570,
+        "conversions": 256,
+        "non_conversions": 314,
+        "share_contacts_pct": 1.38,
+        "share_conversions_pct": 5.52,
+        "conversion_rate_pct": 44.91,
+        "lift_vs_overall": 3.99,
+        "ci95_low_pct": 40.88,
+        "ci95_high_pct": 49.02
+      },
+      {
+        "segment": "Okt",
+        "total_contacts": 718,
+        "conversions": 315,
+        "non_conversions": 403,
+        "share_contacts_pct": 1.74,
+        "share_conversions_pct": 6.79,
+        "conversion_rate_pct": 43.87,
+        "lift_vs_overall": 3.89,
+        "ci95_low_pct": 40.28,
+        "ci95_high_pct": 47.52
+      },
+      {
+        "segment": "Nov",
+        "total_contacts": 4101,
+        "conversions": 416,
+        "non_conversions": 3685,
+        "share_contacts_pct": 9.96,
+        "share_conversions_pct": 8.97,
+        "conversion_rate_pct": 10.14,
+        "lift_vs_overall": 0.9,
+        "ci95_low_pct": 9.26,
+        "ci95_high_pct": 11.11
+      },
+      {
+        "segment": "Des",
+        "total_contacts": 182,
+        "conversions": 89,
+        "non_conversions": 93,
+        "share_contacts_pct": 0.44,
+        "share_conversions_pct": 1.92,
+        "conversion_rate_pct": 48.9,
+        "lift_vs_overall": 4.34,
+        "ci95_low_pct": 41.74,
+        "ci95_high_pct": 56.11
+      }
+    ],
+    "day_of_week": [
+      {
+        "segment": "Senin",
+        "total_contacts": 8514,
+        "conversions": 847,
+        "non_conversions": 7667,
+        "share_contacts_pct": 20.67,
+        "share_conversions_pct": 18.25,
+        "conversion_rate_pct": 9.95,
+        "lift_vs_overall": 0.88,
+        "ci95_low_pct": 9.33,
+        "ci95_high_pct": 10.6
+      },
+      {
+        "segment": "Selasa",
+        "total_contacts": 8090,
+        "conversions": 953,
+        "non_conversions": 7137,
+        "share_contacts_pct": 19.64,
+        "share_conversions_pct": 20.54,
+        "conversion_rate_pct": 11.78,
+        "lift_vs_overall": 1.05,
+        "ci95_low_pct": 11.1,
+        "ci95_high_pct": 12.5
+      },
+      {
+        "segment": "Rabu",
+        "total_contacts": 8134,
+        "conversions": 949,
+        "non_conversions": 7185,
+        "share_contacts_pct": 19.75,
+        "share_conversions_pct": 20.45,
+        "conversion_rate_pct": 11.67,
+        "lift_vs_overall": 1.04,
+        "ci95_low_pct": 10.99,
+        "ci95_high_pct": 12.38
+      },
+      {
+        "segment": "Kamis",
+        "total_contacts": 8623,
+        "conversions": 1045,
+        "non_conversions": 7578,
+        "share_contacts_pct": 20.94,
+        "share_conversions_pct": 22.52,
+        "conversion_rate_pct": 12.12,
+        "lift_vs_overall": 1.08,
+        "ci95_low_pct": 11.45,
+        "ci95_high_pct": 12.82
+      },
+      {
+        "segment": "Jumat",
+        "total_contacts": 7827,
+        "conversions": 846,
+        "non_conversions": 6981,
+        "share_contacts_pct": 19.0,
+        "share_conversions_pct": 18.23,
+        "conversion_rate_pct": 10.81,
+        "lift_vs_overall": 0.96,
+        "ci95_low_pct": 10.14,
+        "ci95_high_pct": 11.52
+      }
+    ],
+    "campaign_band": [
+      {
+        "segment": "1 Kali",
+        "total_contacts": 17642,
+        "conversions": 2300,
+        "non_conversions": 15342,
+        "share_contacts_pct": 42.83,
+        "share_conversions_pct": 49.57,
+        "conversion_rate_pct": 13.04,
+        "lift_vs_overall": 1.16,
+        "ci95_low_pct": 12.55,
+        "ci95_high_pct": 13.54
+      },
+      {
+        "segment": "2 Kali",
+        "total_contacts": 10570,
+        "conversions": 1211,
+        "non_conversions": 9359,
+        "share_contacts_pct": 25.66,
+        "share_conversions_pct": 26.1,
+        "conversion_rate_pct": 11.46,
+        "lift_vs_overall": 1.02,
+        "ci95_low_pct": 10.86,
+        "ci95_high_pct": 12.08
+      },
+      {
+        "segment": "3 Kali",
+        "total_contacts": 5341,
+        "conversions": 574,
+        "non_conversions": 4767,
+        "share_contacts_pct": 12.97,
+        "share_conversions_pct": 12.37,
+        "conversion_rate_pct": 10.75,
+        "lift_vs_overall": 0.95,
+        "ci95_low_pct": 9.94,
+        "ci95_high_pct": 11.61
+      },
+      {
+        "segment": "4–5 Kali",
+        "total_contacts": 4250,
+        "conversions": 369,
+        "non_conversions": 3881,
+        "share_contacts_pct": 10.32,
+        "share_conversions_pct": 7.95,
+        "conversion_rate_pct": 8.68,
+        "lift_vs_overall": 0.77,
+        "ci95_low_pct": 7.87,
+        "ci95_high_pct": 9.57
+      },
+      {
+        "segment": "6–10 Kali",
+        "total_contacts": 2516,
+        "conversions": 159,
+        "non_conversions": 2357,
+        "share_contacts_pct": 6.11,
+        "share_conversions_pct": 3.43,
+        "conversion_rate_pct": 6.32,
+        "lift_vs_overall": 0.56,
+        "ci95_low_pct": 5.43,
+        "ci95_high_pct": 7.34
+      },
+      {
+        "segment": "> 10 Kali",
+        "total_contacts": 869,
+        "conversions": 27,
+        "non_conversions": 842,
+        "share_contacts_pct": 2.11,
+        "share_conversions_pct": 0.58,
+        "conversion_rate_pct": 3.11,
+        "lift_vs_overall": 0.28,
+        "ci95_low_pct": 2.14,
+        "ci95_high_pct": 4.48
+      }
+    ],
+    "pdays_band": [
+      {
+        "segment": "0–5 Hari",
+        "total_contacts": 705,
+        "conversions": 445,
+        "non_conversions": 260,
+        "share_contacts_pct": 1.71,
+        "share_conversions_pct": 9.59,
+        "conversion_rate_pct": 63.12,
+        "lift_vs_overall": 5.6,
+        "ci95_low_pct": 59.5,
+        "ci95_high_pct": 66.6
+      },
+      {
+        "segment": "6–10 Hari",
+        "total_contacts": 606,
+        "conversions": 406,
+        "non_conversions": 200,
+        "share_contacts_pct": 1.47,
+        "share_conversions_pct": 8.75,
+        "conversion_rate_pct": 67.0,
+        "lift_vs_overall": 5.95,
+        "ci95_low_pct": 63.16,
+        "ci95_high_pct": 70.62
+      },
+      {
+        "segment": "> 10 Hari",
+        "total_contacts": 204,
+        "conversions": 116,
+        "non_conversions": 88,
+        "share_contacts_pct": 0.5,
+        "share_conversions_pct": 2.5,
+        "conversion_rate_pct": 56.86,
+        "lift_vs_overall": 5.05,
+        "ci95_low_pct": 50.0,
+        "ci95_high_pct": 63.47
+      },
+      {
+        "segment": "Belum Pernah (999)",
+        "total_contacts": 39673,
+        "conversions": 3673,
+        "non_conversions": 36000,
+        "share_contacts_pct": 96.32,
+        "share_conversions_pct": 79.16,
+        "conversion_rate_pct": 9.26,
+        "lift_vs_overall": 0.82,
+        "ci95_low_pct": 8.98,
+        "ci95_high_pct": 9.55
+      }
+    ],
+    "age_group": [
+      {
+        "segment": "< 25",
+        "total_contacts": 1068,
+        "conversions": 256,
+        "non_conversions": 812,
+        "share_contacts_pct": 2.59,
+        "share_conversions_pct": 5.52,
+        "conversion_rate_pct": 23.97,
+        "lift_vs_overall": 2.13,
+        "ci95_low_pct": 21.51,
+        "ci95_high_pct": 26.62
+      },
+      {
+        "segment": "25–34",
+        "total_contacts": 13686,
+        "conversions": 1666,
+        "non_conversions": 12020,
+        "share_contacts_pct": 33.23,
+        "share_conversions_pct": 35.91,
+        "conversion_rate_pct": 12.17,
+        "lift_vs_overall": 1.08,
+        "ci95_low_pct": 11.64,
+        "ci95_high_pct": 12.73
+      },
+      {
+        "segment": "35–44",
+        "total_contacts": 13500,
+        "conversions": 1168,
+        "non_conversions": 12332,
+        "share_contacts_pct": 32.78,
+        "share_conversions_pct": 25.17,
+        "conversion_rate_pct": 8.65,
+        "lift_vs_overall": 0.77,
+        "ci95_low_pct": 8.19,
+        "ci95_high_pct": 9.14
+      },
+      {
+        "segment": "45–54",
+        "total_contacts": 8704,
+        "conversions": 753,
+        "non_conversions": 7951,
+        "share_contacts_pct": 21.13,
+        "share_conversions_pct": 16.23,
+        "conversion_rate_pct": 8.65,
+        "lift_vs_overall": 0.77,
+        "ci95_low_pct": 8.08,
+        "ci95_high_pct": 9.26
+      },
+      {
+        "segment": "55–64",
+        "total_contacts": 3567,
+        "conversions": 484,
+        "non_conversions": 3083,
+        "share_contacts_pct": 8.66,
+        "share_conversions_pct": 10.43,
+        "conversion_rate_pct": 13.57,
+        "lift_vs_overall": 1.2,
+        "ci95_low_pct": 12.48,
+        "ci95_high_pct": 14.73
+      },
+      {
+        "segment": "65+",
+        "total_contacts": 663,
+        "conversions": 313,
+        "non_conversions": 350,
+        "share_contacts_pct": 1.61,
+        "share_conversions_pct": 6.75,
+        "conversion_rate_pct": 47.21,
+        "lift_vs_overall": 4.19,
+        "ci95_low_pct": 43.44,
+        "ci95_high_pct": 51.01
+      }
+    ],
+    "job": [
+      {
+        "segment": "Pelajar/Mahasiswa",
+        "total_contacts": 875,
+        "conversions": 275,
+        "non_conversions": 600,
+        "share_contacts_pct": 2.12,
+        "share_conversions_pct": 5.93,
+        "conversion_rate_pct": 31.43,
+        "lift_vs_overall": 2.79,
+        "ci95_low_pct": 28.44,
+        "ci95_high_pct": 34.58
+      },
+      {
+        "segment": "Pensiunan (Retired)",
+        "total_contacts": 1720,
+        "conversions": 434,
+        "non_conversions": 1286,
+        "share_contacts_pct": 4.18,
+        "share_conversions_pct": 9.35,
+        "conversion_rate_pct": 25.23,
+        "lift_vs_overall": 2.24,
+        "ci95_low_pct": 23.24,
+        "ci95_high_pct": 27.34
+      },
+      {
+        "segment": "Tidak Bekerja",
+        "total_contacts": 1014,
+        "conversions": 144,
+        "non_conversions": 870,
+        "share_contacts_pct": 2.46,
+        "share_conversions_pct": 3.1,
+        "conversion_rate_pct": 14.2,
+        "lift_vs_overall": 1.26,
+        "ci95_low_pct": 12.19,
+        "ci95_high_pct": 16.48
+      },
+      {
+        "segment": "Admin",
+        "total_contacts": 10422,
+        "conversions": 1352,
+        "non_conversions": 9070,
+        "share_contacts_pct": 25.3,
+        "share_conversions_pct": 29.14,
+        "conversion_rate_pct": 12.97,
+        "lift_vs_overall": 1.15,
+        "ci95_low_pct": 12.34,
+        "ci95_high_pct": 13.63
+      },
+      {
+        "segment": "Manajemen",
+        "total_contacts": 2924,
+        "conversions": 328,
+        "non_conversions": 2596,
+        "share_contacts_pct": 7.1,
+        "share_conversions_pct": 7.07,
+        "conversion_rate_pct": 11.22,
+        "lift_vs_overall": 1.0,
+        "ci95_low_pct": 10.12,
+        "ci95_high_pct": 12.41
+      },
+      {
+        "segment": "Tidak Diketahui",
+        "total_contacts": 330,
+        "conversions": 37,
+        "non_conversions": 293,
+        "share_contacts_pct": 0.8,
+        "share_conversions_pct": 0.8,
+        "conversion_rate_pct": 11.21,
+        "lift_vs_overall": 1.0,
+        "ci95_low_pct": 8.24,
+        "ci95_high_pct": 15.07
+      },
+      {
+        "segment": "Teknisi",
+        "total_contacts": 6743,
+        "conversions": 730,
+        "non_conversions": 6013,
+        "share_contacts_pct": 16.37,
+        "share_conversions_pct": 15.73,
+        "conversion_rate_pct": 10.83,
+        "lift_vs_overall": 0.96,
+        "ci95_low_pct": 10.11,
+        "ci95_high_pct": 11.59
+      },
+      {
+        "segment": "Wiraswasta",
+        "total_contacts": 1421,
+        "conversions": 149,
+        "non_conversions": 1272,
+        "share_contacts_pct": 3.45,
+        "share_conversions_pct": 3.21,
+        "conversion_rate_pct": 10.49,
+        "lift_vs_overall": 0.93,
+        "ci95_low_pct": 9.0,
+        "ci95_high_pct": 12.19
+      },
+      {
+        "segment": "Pekerja Rumah Tangga",
+        "total_contacts": 1060,
+        "conversions": 106,
+        "non_conversions": 954,
+        "share_contacts_pct": 2.57,
+        "share_conversions_pct": 2.28,
+        "conversion_rate_pct": 10.0,
+        "lift_vs_overall": 0.89,
+        "ci95_low_pct": 8.34,
+        "ci95_high_pct": 11.95
+      },
+      {
+        "segment": "Wirausaha",
+        "total_contacts": 1456,
+        "conversions": 124,
+        "non_conversions": 1332,
+        "share_contacts_pct": 3.54,
+        "share_conversions_pct": 2.67,
+        "conversion_rate_pct": 8.52,
+        "lift_vs_overall": 0.76,
+        "ci95_low_pct": 7.19,
+        "ci95_high_pct": 10.06
+      },
+      {
+        "segment": "Layanan (Services)",
+        "total_contacts": 3969,
+        "conversions": 323,
+        "non_conversions": 3646,
+        "share_contacts_pct": 9.64,
+        "share_conversions_pct": 6.96,
+        "conversion_rate_pct": 8.14,
+        "lift_vs_overall": 0.72,
+        "ci95_low_pct": 7.33,
+        "ci95_high_pct": 9.03
+      },
+      {
+        "segment": "Blue-collar",
+        "total_contacts": 9254,
+        "conversions": 638,
+        "non_conversions": 8616,
+        "share_contacts_pct": 22.47,
+        "share_conversions_pct": 13.75,
+        "conversion_rate_pct": 6.89,
+        "lift_vs_overall": 0.61,
+        "ci95_low_pct": 6.4,
+        "ci95_high_pct": 7.43
+      }
+    ],
+    "education": [
+      {
+        "segment": "Tidak Sekolah",
+        "total_contacts": 18,
+        "conversions": 4,
+        "non_conversions": 14,
+        "share_contacts_pct": 0.04,
+        "share_conversions_pct": 0.09,
+        "conversion_rate_pct": 22.22,
+        "lift_vs_overall": 1.97,
+        "ci95_low_pct": 9.0,
+        "ci95_high_pct": 45.21
+      },
+      {
+        "segment": "Tidak Diketahui",
+        "total_contacts": 1731,
+        "conversions": 251,
+        "non_conversions": 1480,
+        "share_contacts_pct": 4.2,
+        "share_conversions_pct": 5.41,
+        "conversion_rate_pct": 14.5,
+        "lift_vs_overall": 1.29,
+        "ci95_low_pct": 12.92,
+        "ci95_high_pct": 16.24
+      },
+      {
+        "segment": "Sarjana (University)",
+        "total_contacts": 12168,
+        "conversions": 1670,
+        "non_conversions": 10498,
+        "share_contacts_pct": 29.54,
+        "share_conversions_pct": 35.99,
+        "conversion_rate_pct": 13.72,
+        "lift_vs_overall": 1.22,
+        "ci95_low_pct": 13.12,
+        "ci95_high_pct": 14.35
+      },
+      {
+        "segment": "Kursus Profesional",
+        "total_contacts": 5243,
+        "conversions": 595,
+        "non_conversions": 4648,
+        "share_contacts_pct": 12.73,
+        "share_conversions_pct": 12.82,
+        "conversion_rate_pct": 11.35,
+        "lift_vs_overall": 1.01,
+        "ci95_low_pct": 10.52,
+        "ci95_high_pct": 12.24
+      },
+      {
+        "segment": "SMA (High School)",
+        "total_contacts": 9515,
+        "conversions": 1031,
+        "non_conversions": 8484,
+        "share_contacts_pct": 23.1,
+        "share_conversions_pct": 22.22,
+        "conversion_rate_pct": 10.84,
+        "lift_vs_overall": 0.96,
+        "ci95_low_pct": 10.23,
+        "ci95_high_pct": 11.48
+      },
+      {
+        "segment": "Dasar 4 Tahun",
+        "total_contacts": 4176,
+        "conversions": 428,
+        "non_conversions": 3748,
+        "share_contacts_pct": 10.14,
+        "share_conversions_pct": 9.22,
+        "conversion_rate_pct": 10.25,
+        "lift_vs_overall": 0.91,
+        "ci95_low_pct": 9.37,
+        "ci95_high_pct": 11.21
+      },
+      {
+        "segment": "Dasar 6 Tahun",
+        "total_contacts": 2292,
+        "conversions": 188,
+        "non_conversions": 2104,
+        "share_contacts_pct": 5.56,
+        "share_conversions_pct": 4.05,
+        "conversion_rate_pct": 8.2,
+        "lift_vs_overall": 0.73,
+        "ci95_low_pct": 7.15,
+        "ci95_high_pct": 9.4
+      },
+      {
+        "segment": "Dasar 9 Tahun",
+        "total_contacts": 6045,
+        "conversions": 473,
+        "non_conversions": 5572,
+        "share_contacts_pct": 14.68,
+        "share_conversions_pct": 10.19,
+        "conversion_rate_pct": 7.82,
+        "lift_vs_overall": 0.69,
+        "ci95_low_pct": 7.17,
+        "ci95_high_pct": 8.53
+      }
+    ],
+    "marital": [
+      {
+        "segment": "Tidak Diketahui",
+        "total_contacts": 80,
+        "conversions": 12,
+        "non_conversions": 68,
+        "share_contacts_pct": 0.19,
+        "share_conversions_pct": 0.26,
+        "conversion_rate_pct": 15.0,
+        "lift_vs_overall": 1.33,
+        "ci95_low_pct": 8.79,
+        "ci95_high_pct": 24.41
+      },
+      {
+        "segment": "Lajang",
+        "total_contacts": 11568,
+        "conversions": 1620,
+        "non_conversions": 9948,
+        "share_contacts_pct": 28.09,
+        "share_conversions_pct": 34.91,
+        "conversion_rate_pct": 14.0,
+        "lift_vs_overall": 1.24,
+        "ci95_low_pct": 13.38,
+        "ci95_high_pct": 14.65
+      },
+      {
+        "segment": "Cerai",
+        "total_contacts": 4612,
+        "conversions": 476,
+        "non_conversions": 4136,
+        "share_contacts_pct": 11.2,
+        "share_conversions_pct": 10.26,
+        "conversion_rate_pct": 10.32,
+        "lift_vs_overall": 0.92,
+        "ci95_low_pct": 9.48,
+        "ci95_high_pct": 11.23
+      },
+      {
+        "segment": "Menikah",
+        "total_contacts": 24928,
+        "conversions": 2532,
+        "non_conversions": 22396,
+        "share_contacts_pct": 60.52,
+        "share_conversions_pct": 54.57,
+        "conversion_rate_pct": 10.16,
+        "lift_vs_overall": 0.9,
+        "ci95_low_pct": 9.79,
+        "ci95_high_pct": 10.54
+      }
+    ],
+    "default": [
+      {
+        "segment": "no",
+        "total_contacts": 32588,
+        "conversions": 4197,
+        "non_conversions": 28391,
+        "share_contacts_pct": 79.12,
+        "share_conversions_pct": 90.45,
+        "conversion_rate_pct": 12.88,
+        "lift_vs_overall": 1.14,
+        "ci95_low_pct": 12.52,
+        "ci95_high_pct": 13.25
+      },
+      {
+        "segment": "Unknown",
+        "total_contacts": 8597,
+        "conversions": 443,
+        "non_conversions": 8154,
+        "share_contacts_pct": 20.87,
+        "share_conversions_pct": 9.55,
+        "conversion_rate_pct": 5.15,
+        "lift_vs_overall": 0.46,
+        "ci95_low_pct": 4.71,
+        "ci95_high_pct": 5.64
+      },
+      {
+        "segment": "yes",
+        "total_contacts": 3,
+        "conversions": 0,
+        "non_conversions": 3,
+        "share_contacts_pct": 0.01,
+        "share_conversions_pct": 0.0,
+        "conversion_rate_pct": 0.0,
+        "lift_vs_overall": 0.0,
+        "ci95_low_pct": 0.0,
+        "ci95_high_pct": 56.15
+      }
+    ],
+    "loan_profile": [
+      {
+        "segment": "KPR Saja",
+        "total_contacts": 17885,
+        "conversions": 2098,
+        "non_conversions": 15787,
+        "share_contacts_pct": 43.42,
+        "share_conversions_pct": 45.22,
+        "conversion_rate_pct": 11.73,
+        "lift_vs_overall": 1.04,
+        "ci95_low_pct": 11.27,
+        "ci95_high_pct": 12.21
+      },
+      {
+        "segment": "KPR + Kredit Pribadi",
+        "total_contacts": 3691,
+        "conversions": 409,
+        "non_conversions": 3282,
+        "share_contacts_pct": 8.96,
+        "share_conversions_pct": 8.81,
+        "conversion_rate_pct": 11.08,
+        "lift_vs_overall": 0.98,
+        "ci95_low_pct": 10.11,
+        "ci95_high_pct": 12.13
+      },
+      {
+        "segment": "Tanpa KPR & Kredit",
+        "total_contacts": 16065,
+        "conversions": 1752,
+        "non_conversions": 14313,
+        "share_contacts_pct": 39.0,
+        "share_conversions_pct": 37.76,
+        "conversion_rate_pct": 10.91,
+        "lift_vs_overall": 0.97,
+        "ci95_low_pct": 10.43,
+        "ci95_high_pct": 11.4
+      },
+      {
+        "segment": "Tidak Diketahui",
+        "total_contacts": 990,
+        "conversions": 107,
+        "non_conversions": 883,
+        "share_contacts_pct": 2.4,
+        "share_conversions_pct": 2.31,
+        "conversion_rate_pct": 10.81,
+        "lift_vs_overall": 0.96,
+        "ci95_low_pct": 9.02,
+        "ci95_high_pct": 12.9
+      },
+      {
+        "segment": "Kredit Pribadi Saja",
+        "total_contacts": 2557,
+        "conversions": 274,
+        "non_conversions": 2283,
+        "share_contacts_pct": 6.21,
+        "share_conversions_pct": 5.91,
+        "conversion_rate_pct": 10.72,
+        "lift_vs_overall": 0.95,
+        "ci95_low_pct": 9.58,
+        "ci95_high_pct": 11.97
+      }
+    ]
+  },
+  "sequential_blocks": [
+    {
+      "block_id": 1,
+      "block_label": "01 · Mei",
+      "wave": "Gelombang 1 (Blok 1–7)",
+      "month": "Mei",
+      "total_contacts": 7763,
+      "conversions": 240,
+      "conversion_rate_pct": 3.09,
+      "ci95_low_pct": 2.73,
+      "ci95_high_pct": 3.5,
+      "avg_euribor3m": 4.858,
+      "avg_emp_var_rate": 1.1,
+      "avg_cons_conf_idx": -36.4,
+      "avg_cons_price_idx": 93.994,
+      "avg_nr_employed": 5191.0
+    },
+    {
+      "block_id": 2,
+      "block_label": "02 · Jun",
+      "wave": "Gelombang 1 (Blok 1–7)",
+      "month": "Jun",
+      "total_contacts": 4374,
+      "conversions": 188,
+      "conversion_rate_pct": 4.3,
+      "ci95_low_pct": 3.74,
+      "ci95_high_pct": 4.94,
+      "avg_euribor3m": 4.932,
+      "avg_emp_var_rate": 1.4,
+      "avg_cons_conf_idx": -41.8,
+      "avg_cons_price_idx": 94.465,
+      "avg_nr_employed": 5228.1
+    },
+    {
+      "block_id": 3,
+      "block_label": "03 · Jul",
+      "wave": "Gelombang 1 (Blok 1–7)",
+      "month": "Jul",
+      "total_contacts": 6685,
+      "conversions": 407,
+      "conversion_rate_pct": 6.09,
+      "ci95_low_pct": 5.54,
+      "ci95_high_pct": 6.69,
+      "avg_euribor3m": 4.962,
+      "avg_emp_var_rate": 1.4,
+      "avg_cons_conf_idx": -42.7,
+      "avg_cons_price_idx": 93.918,
+      "avg_nr_employed": 5228.1
+    },
+    {
+      "block_id": 4,
+      "block_label": "04 · Agu",
+      "wave": "Gelombang 1 (Blok 1–7)",
+      "month": "Agu",
+      "total_contacts": 5175,
+      "conversions": 271,
+      "conversion_rate_pct": 5.24,
+      "ci95_low_pct": 4.66,
+      "ci95_high_pct": 5.88,
+      "avg_euribor3m": 4.965,
+      "avg_emp_var_rate": 1.4,
+      "avg_cons_conf_idx": -36.1,
+      "avg_cons_price_idx": 93.444,
+      "avg_nr_employed": 5228.1
+    },
+    {
+      "block_id": 5,
+      "block_label": "05 · Okt",
+      "wave": "Gelombang 1 (Blok 1–7)",
+      "month": "Okt",
+      "total_contacts": 67,
+      "conversions": 42,
+      "conversion_rate_pct": 62.69,
+      "ci95_low_pct": 50.72,
+      "ci95_high_pct": 73.28,
+      "avg_euribor3m": 4.924,
+      "avg_emp_var_rate": -0.1,
+      "avg_cons_conf_idx": -40.4,
+      "avg_cons_price_idx": 93.798,
+      "avg_nr_employed": 5195.8
+    },
+    {
+      "block_id": 6,
+      "block_label": "06 · Nov",
+      "wave": "Gelombang 1 (Blok 1–7)",
+      "month": "Nov",
+      "total_contacts": 3616,
+      "conversions": 190,
+      "conversion_rate_pct": 5.25,
+      "ci95_low_pct": 4.57,
+      "ci95_high_pct": 6.03,
+      "avg_euribor3m": 4.115,
+      "avg_emp_var_rate": -0.1,
+      "avg_cons_conf_idx": -42.0,
+      "avg_cons_price_idx": 93.2,
+      "avg_nr_employed": 5195.8
+    },
+    {
+      "block_id": 7,
+      "block_label": "07 · Des",
+      "wave": "Gelombang 1 (Blok 1–7)",
+      "month": "Des",
+      "total_contacts": 10,
+      "conversions": 1,
+      "conversion_rate_pct": 10.0,
+      "ci95_low_pct": 1.79,
+      "ci95_high_pct": 40.42,
+      "avg_euribor3m": 3.493,
+      "avg_emp_var_rate": -0.2,
+      "avg_cons_conf_idx": -45.9,
+      "avg_cons_price_idx": 92.756,
+      "avg_nr_employed": 5176.3
+    },
+    {
+      "block_id": 8,
+      "block_label": "08 · Mar",
+      "wave": "Gelombang 2 (Blok 8–17)",
+      "month": "Mar",
+      "total_contacts": 282,
+      "conversions": 126,
+      "conversion_rate_pct": 44.68,
+      "ci95_low_pct": 38.99,
+      "ci95_high_pct": 50.52,
+      "avg_euribor3m": 1.646,
+      "avg_emp_var_rate": -1.8,
+      "avg_cons_conf_idx": -50.0,
+      "avg_cons_price_idx": 92.843,
+      "avg_nr_employed": 5099.1
+    },
+    {
+      "block_id": 9,
+      "block_label": "09 · Apr",
+      "wave": "Gelombang 2 (Blok 8–17)",
+      "month": "Apr",
+      "total_contacts": 2458,
+      "conversions": 442,
+      "conversion_rate_pct": 17.98,
+      "ci95_low_pct": 16.51,
+      "ci95_high_pct": 19.55,
+      "avg_euribor3m": 1.412,
+      "avg_emp_var_rate": -1.8,
+      "avg_cons_conf_idx": -47.1,
+      "avg_cons_price_idx": 93.075,
+      "avg_nr_employed": 5099.1
+    },
+    {
+      "block_id": 10,
+      "block_label": "10 · Mei",
+      "wave": "Gelombang 2 (Blok 8–17)",
+      "month": "Mei",
+      "total_contacts": 5794,
+      "conversions": 524,
+      "conversion_rate_pct": 9.04,
+      "ci95_low_pct": 8.33,
+      "ci95_high_pct": 9.81,
+      "avg_euribor3m": 1.294,
+      "avg_emp_var_rate": -1.8,
+      "avg_cons_conf_idx": -46.2,
+      "avg_cons_price_idx": 92.893,
+      "avg_nr_employed": 5099.1
+    },
+    {
+      "block_id": 11,
+      "block_label": "11 · Jun",
+      "wave": "Gelombang 2 (Blok 8–17)",
+      "month": "Jun",
+      "total_contacts": 715,
+      "conversions": 264,
+      "conversion_rate_pct": 36.92,
+      "ci95_low_pct": 33.46,
+      "ci95_high_pct": 40.52,
+      "avg_euribor3m": 1.258,
+      "avg_emp_var_rate": -2.9,
+      "avg_cons_conf_idx": -40.8,
+      "avg_cons_price_idx": 92.963,
+      "avg_nr_employed": 5076.2
+    },
+    {
+      "block_id": 12,
+      "block_label": "12 · Jul",
+      "wave": "Gelombang 2 (Blok 8–17)",
+      "month": "Jul",
+      "total_contacts": 178,
+      "conversions": 66,
+      "conversion_rate_pct": 37.08,
+      "ci95_low_pct": 30.33,
+      "ci95_high_pct": 44.38,
+      "avg_euribor3m": 1.025,
+      "avg_emp_var_rate": -2.9,
+      "avg_cons_conf_idx": -33.6,
+      "avg_cons_price_idx": 92.469,
+      "avg_nr_employed": 5076.2
+    },
+    {
+      "block_id": 13,
+      "block_label": "13 · Agu",
+      "wave": "Gelombang 2 (Blok 8–17)",
+      "month": "Agu",
+      "total_contacts": 770,
+      "conversions": 264,
+      "conversion_rate_pct": 34.29,
+      "ci95_low_pct": 31.02,
+      "ci95_high_pct": 37.71,
+      "avg_euribor3m": 0.866,
+      "avg_emp_var_rate": -2.9,
+      "avg_cons_conf_idx": -31.4,
+      "avg_cons_price_idx": 92.201,
+      "avg_nr_employed": 5076.2
+    },
+    {
+      "block_id": 14,
+      "block_label": "14 · Sep",
+      "wave": "Gelombang 2 (Blok 8–17)",
+      "month": "Sep",
+      "total_contacts": 267,
+      "conversions": 106,
+      "conversion_rate_pct": 39.7,
+      "ci95_low_pct": 34.02,
+      "ci95_high_pct": 45.68,
+      "avg_euribor3m": 0.783,
+      "avg_emp_var_rate": -3.4,
+      "avg_cons_conf_idx": -29.8,
+      "avg_cons_price_idx": 92.379,
+      "avg_nr_employed": 5017.5
+    },
+    {
+      "block_id": 15,
+      "block_label": "15 · Okt",
+      "wave": "Gelombang 2 (Blok 8–17)",
+      "month": "Okt",
+      "total_contacts": 447,
+      "conversions": 180,
+      "conversion_rate_pct": 40.27,
+      "ci95_low_pct": 35.82,
+      "ci95_high_pct": 44.88,
+      "avg_euribor3m": 0.735,
+      "avg_emp_var_rate": -3.4,
+      "avg_cons_conf_idx": -26.9,
+      "avg_cons_price_idx": 92.431,
+      "avg_nr_employed": 5017.5
+    },
+    {
+      "block_id": 16,
+      "block_label": "16 · Nov",
+      "wave": "Gelombang 2 (Blok 8–17)",
+      "month": "Nov",
+      "total_contacts": 357,
+      "conversions": 168,
+      "conversion_rate_pct": 47.06,
+      "ci95_low_pct": 41.94,
+      "ci95_high_pct": 52.24,
+      "avg_euribor3m": 0.716,
+      "avg_emp_var_rate": -3.4,
+      "avg_cons_conf_idx": -30.1,
+      "avg_cons_price_idx": 92.649,
+      "avg_nr_employed": 5017.5
+    },
+    {
+      "block_id": 17,
+      "block_label": "17 · Des",
+      "wave": "Gelombang 2 (Blok 8–17)",
+      "month": "Des",
+      "total_contacts": 172,
+      "conversions": 88,
+      "conversion_rate_pct": 51.16,
+      "ci95_low_pct": 43.75,
+      "ci95_high_pct": 58.53,
+      "avg_euribor3m": 0.713,
+      "avg_emp_var_rate": -3.0,
+      "avg_cons_conf_idx": -33.0,
+      "avg_cons_price_idx": 92.713,
+      "avg_nr_employed": 5023.5
+    },
+    {
+      "block_id": 18,
+      "block_label": "18 · Mar",
+      "wave": "Gelombang 3 (Blok 18–26)",
+      "month": "Mar",
+      "total_contacts": 264,
+      "conversions": 150,
+      "conversion_rate_pct": 56.82,
+      "ci95_low_pct": 50.79,
+      "ci95_high_pct": 62.65,
+      "avg_euribor3m": 0.646,
+      "avg_emp_var_rate": -1.8,
+      "avg_cons_conf_idx": -34.8,
+      "avg_cons_price_idx": 93.369,
+      "avg_nr_employed": 5008.7
+    },
+    {
+      "block_id": 19,
+      "block_label": "19 · Apr",
+      "wave": "Gelombang 3 (Blok 18–26)",
+      "month": "Apr",
+      "total_contacts": 174,
+      "conversions": 97,
+      "conversion_rate_pct": 55.75,
+      "ci95_low_pct": 48.32,
+      "ci95_high_pct": 62.92,
+      "avg_euribor3m": 0.646,
+      "avg_emp_var_rate": -1.8,
+      "avg_cons_conf_idx": -34.6,
+      "avg_cons_price_idx": 93.749,
+      "avg_nr_employed": 5008.7
+    },
+    {
+      "block_id": 20,
+      "block_label": "20 · Mei",
+      "wave": "Gelombang 3 (Blok 18–26)",
+      "month": "Mei",
+      "total_contacts": 212,
+      "conversions": 122,
+      "conversion_rate_pct": 57.55,
+      "ci95_low_pct": 50.82,
+      "ci95_high_pct": 64.01,
+      "avg_euribor3m": 0.686,
+      "avg_emp_var_rate": -1.8,
+      "avg_cons_conf_idx": -40.0,
+      "avg_cons_price_idx": 93.876,
+      "avg_nr_employed": 5008.7
+    },
+    {
+      "block_id": 21,
+      "block_label": "21 · Jun",
+      "wave": "Gelombang 3 (Blok 18–26)",
+      "month": "Jun",
+      "total_contacts": 229,
+      "conversions": 107,
+      "conversion_rate_pct": 46.72,
+      "ci95_low_pct": 40.37,
+      "ci95_high_pct": 53.19,
+      "avg_euribor3m": 0.733,
+      "avg_emp_var_rate": -1.7,
+      "avg_cons_conf_idx": -39.8,
+      "avg_cons_price_idx": 94.055,
+      "avg_nr_employed": 4991.6
+    },
+    {
+      "block_id": 22,
+      "block_label": "22 · Jul",
+      "wave": "Gelombang 3 (Blok 18–26)",
+      "month": "Jul",
+      "total_contacts": 311,
+      "conversions": 176,
+      "conversion_rate_pct": 56.59,
+      "ci95_low_pct": 51.04,
+      "ci95_high_pct": 61.99,
+      "avg_euribor3m": 0.85,
+      "avg_emp_var_rate": -1.7,
+      "avg_cons_conf_idx": -40.3,
+      "avg_cons_price_idx": 94.215,
+      "avg_nr_employed": 4991.6
+    },
+    {
+      "block_id": 23,
+      "block_label": "23 · Agu",
+      "wave": "Gelombang 3 (Blok 18–26)",
+      "month": "Agu",
+      "total_contacts": 233,
+      "conversions": 120,
+      "conversion_rate_pct": 51.5,
+      "ci95_low_pct": 45.11,
+      "ci95_high_pct": 57.84,
+      "avg_euribor3m": 0.899,
+      "avg_emp_var_rate": -1.7,
+      "avg_cons_conf_idx": -38.3,
+      "avg_cons_price_idx": 94.027,
+      "avg_nr_employed": 4991.6
+    },
+    {
+      "block_id": 24,
+      "block_label": "24 · Sep",
+      "wave": "Gelombang 3 (Blok 18–26)",
+      "month": "Sep",
+      "total_contacts": 303,
+      "conversions": 150,
+      "conversion_rate_pct": 49.5,
+      "ci95_low_pct": 43.92,
+      "ci95_high_pct": 55.11,
+      "avg_euribor3m": 0.88,
+      "avg_emp_var_rate": -1.1,
+      "avg_cons_conf_idx": -37.5,
+      "avg_cons_price_idx": 94.199,
+      "avg_nr_employed": 4963.6
+    },
+    {
+      "block_id": 25,
+      "block_label": "25 · Okt",
+      "wave": "Gelombang 3 (Blok 18–26)",
+      "month": "Okt",
+      "total_contacts": 204,
+      "conversions": 93,
+      "conversion_rate_pct": 45.59,
+      "ci95_low_pct": 38.9,
+      "ci95_high_pct": 52.44,
+      "avg_euribor3m": 0.995,
+      "avg_emp_var_rate": -1.1,
+      "avg_cons_conf_idx": -49.5,
+      "avg_cons_price_idx": 94.601,
+      "avg_nr_employed": 4963.6
+    },
+    {
+      "block_id": 26,
+      "block_label": "26 · Nov",
+      "wave": "Gelombang 3 (Blok 18–26)",
+      "month": "Nov",
+      "total_contacts": 128,
+      "conversions": 58,
+      "conversion_rate_pct": 45.31,
+      "ci95_low_pct": 36.95,
+      "ci95_high_pct": 53.95,
+      "avg_euribor3m": 1.042,
+      "avg_emp_var_rate": -1.1,
+      "avg_cons_conf_idx": -50.8,
+      "avg_cons_price_idx": 94.767,
+      "avg_nr_employed": 4963.6
+    }
+  ],
+  "chi_square_tests": {
+    "poutcome": {
+      "chi2": 4230.52,
+      "dof": 2,
+      "p_value": 0.0,
+      "cramers_v": 0.3205
+    },
+    "euribor_regime": {
+      "chi2": 3610.4,
+      "dof": 2,
+      "p_value": 0.0,
+      "cramers_v": 0.2961
+    },
+    "campaign_wave": {
+      "chi2": 5355.87,
+      "dof": 2,
+      "p_value": 0.0,
+      "cramers_v": 0.3606
+    },
+    "month": {
+      "chi2": 3101.15,
+      "dof": 9,
+      "p_value": 0.0,
+      "cramers_v": 0.2744
+    },
+    "contact": {
+      "chi2": 862.32,
+      "dof": 1,
+      "p_value": 1.526e-189,
+      "cramers_v": 0.1447
+    },
+    "job": {
+      "chi2": 961.24,
+      "dof": 11,
+      "p_value": 4.1898e-199,
+      "cramers_v": 0.1528
+    },
+    "age_group": {
+      "chi2": 1211.32,
+      "dof": 5,
+      "p_value": 1.0399e-259,
+      "cramers_v": 0.1715
+    },
+    "default": {
+      "chi2": 406.58,
+      "dof": 2,
+      "p_value": 5.162e-89,
+      "cramers_v": 0.0994
+    },
+    "education": {
+      "chi2": 193.11,
+      "dof": 7,
+      "p_value": 3.3052e-38,
+      "cramers_v": 0.0685
+    },
+    "campaign_band": {
+      "chi2": 205.01,
+      "dof": 5,
+      "p_value": 2.4014e-42,
+      "cramers_v": 0.0706
+    },
+    "marital": {
+      "chi2": 122.66,
+      "dof": 3,
+      "p_value": 2.068e-26,
+      "cramers_v": 0.0546
+    },
+    "day_of_week": {
+      "chi2": 26.14,
+      "dof": 4,
+      "p_value": 2.9585e-05,
+      "cramers_v": 0.0252
+    },
+    "housing": {
+      "chi2": 5.68,
+      "dof": 2,
+      "p_value": 0.058294,
+      "cramers_v": 0.0117
+    },
+    "loan": {
+      "chi2": 1.09,
+      "dof": 2,
+      "p_value": 0.57868,
+      "cramers_v": 0.0052
+    }
+  },
+  "numeric_tests": {
+    "age": {
+      "yes_mean": 40.9131,
+      "yes_median": 37.0,
+      "no_mean": 39.9112,
+      "no_median": 38.0,
+      "mannwhitney_u": 82955833.5,
+      "mannwhitney_p": 0.016081,
+      "pearson_point_biserial_r": 0.0304,
+      "spearman_rho": -0.0119
+    },
+    "campaign": {
+      "yes_mean": 2.0517,
+      "yes_median": 2.0,
+      "no_mean": 2.6331,
+      "no_median": 2.0,
+      "mannwhitney_u": 75428808.5,
+      "mannwhitney_p": 3.4185e-38,
+      "pearson_point_biserial_r": -0.0664,
+      "spearman_rho": -0.0637
+    },
+    "previous": {
+      "yes_mean": 0.4927,
+      "yes_median": 0.0,
+      "no_mean": 0.1324,
+      "no_median": 0.0,
+      "mannwhitney_u": 103324818.5,
+      "mannwhitney_p": 0.0,
+      "pearson_point_biserial_r": 0.2302,
+      "spearman_rho": 0.2009
+    },
+    "emp.var.rate": {
+      "yes_mean": -1.2334,
+      "yes_median": -1.8,
+      "no_mean": 0.2489,
+      "no_median": 1.1,
+      "mannwhitney_u": 48033797.0,
+      "mannwhitney_p": 0.0,
+      "pearson_point_biserial_r": -0.2983,
+      "spearman_rho": -0.2475
+    },
+    "cons.price.idx": {
+      "yes_mean": 93.3544,
+      "yes_median": 93.2,
+      "no_mean": 93.6038,
+      "no_median": 93.918,
+      "mannwhitney_u": 66041971.5,
+      "mannwhitney_p": 9.5726e-136,
+      "pearson_point_biserial_r": -0.1362,
+      "spearman_rho": -0.1222
+    },
+    "cons.conf.idx": {
+      "yes_mean": -39.7898,
+      "yes_median": -40.4,
+      "no_mean": -40.5931,
+      "no_median": -41.8,
+      "mannwhitney_u": 91117811.5,
+      "mannwhitney_p": 5.902e-17,
+      "pearson_point_biserial_r": 0.0549,
+      "spearman_rho": 0.0412
+    },
+    "euribor3m": {
+      "yes_mean": 2.1231,
+      "yes_median": 1.266,
+      "no_mean": 3.8115,
+      "no_median": 4.857,
+      "mannwhitney_u": 43501741.5,
+      "mannwhitney_p": 0.0,
+      "pearson_point_biserial_r": -0.3078,
+      "spearman_rho": -0.2668
+    },
+    "nr.employed": {
+      "yes_mean": 5095.116,
+      "yes_median": 5099.1,
+      "no_mean": 5176.1666,
+      "no_median": 5195.8,
+      "mannwhitney_u": 42565804.0,
+      "mannwhitney_p": 0.0,
+      "pearson_point_biserial_r": -0.3547,
+      "spearman_rho": -0.284
+    }
+  },
+  "correlation_matrix": {
+    "age": {
+      "age": 1.0,
+      "campaign": 0.0046,
+      "previous": 0.0244,
+      "emp.var.rate": -0.0004,
+      "cons.price.idx": 0.0009,
+      "cons.conf.idx": 0.1294,
+      "euribor3m": 0.0108,
+      "nr.employed": -0.0177,
+      "y_binary": 0.0304
+    },
+    "campaign": {
+      "age": 0.0046,
+      "campaign": 1.0,
+      "previous": -0.0791,
+      "emp.var.rate": 0.1508,
+      "cons.price.idx": 0.1278,
+      "cons.conf.idx": -0.0137,
+      "euribor3m": 0.1351,
+      "nr.employed": 0.1441,
+      "y_binary": -0.0664
+    },
+    "previous": {
+      "age": 0.0244,
+      "campaign": -0.0791,
+      "previous": 1.0,
+      "emp.var.rate": -0.4205,
+      "cons.price.idx": -0.2031,
+      "cons.conf.idx": -0.0509,
+      "euribor3m": -0.4545,
+      "nr.employed": -0.5013,
+      "y_binary": 0.2302
+    },
+    "emp.var.rate": {
+      "age": -0.0004,
+      "campaign": 0.1508,
+      "previous": -0.4205,
+      "emp.var.rate": 1.0,
+      "cons.price.idx": 0.7753,
+      "cons.conf.idx": 0.196,
+      "euribor3m": 0.9722,
+      "nr.employed": 0.907,
+      "y_binary": -0.2983
+    },
+    "cons.price.idx": {
+      "age": 0.0009,
+      "campaign": 0.1278,
+      "previous": -0.2031,
+      "emp.var.rate": 0.7753,
+      "cons.price.idx": 1.0,
+      "cons.conf.idx": 0.059,
+      "euribor3m": 0.6882,
+      "nr.employed": 0.522,
+      "y_binary": -0.1362
+    },
+    "cons.conf.idx": {
+      "age": 0.1294,
+      "campaign": -0.0137,
+      "previous": -0.0509,
+      "emp.var.rate": 0.196,
+      "cons.price.idx": 0.059,
+      "cons.conf.idx": 1.0,
+      "euribor3m": 0.2777,
+      "nr.employed": 0.1005,
+      "y_binary": 0.0549
+    },
+    "euribor3m": {
+      "age": 0.0108,
+      "campaign": 0.1351,
+      "previous": -0.4545,
+      "emp.var.rate": 0.9722,
+      "cons.price.idx": 0.6882,
+      "cons.conf.idx": 0.2777,
+      "euribor3m": 1.0,
+      "nr.employed": 0.9452,
+      "y_binary": -0.3078
+    },
+    "nr.employed": {
+      "age": -0.0177,
+      "campaign": 0.1441,
+      "previous": -0.5013,
+      "emp.var.rate": 0.907,
+      "cons.price.idx": 0.522,
+      "cons.conf.idx": 0.1005,
+      "euribor3m": 0.9452,
+      "nr.employed": 1.0,
+      "y_binary": -0.3547
+    },
+    "y_binary": {
+      "age": 0.0304,
+      "campaign": -0.0664,
+      "previous": 0.2302,
+      "emp.var.rate": -0.2983,
+      "cons.price.idx": -0.1362,
+      "cons.conf.idx": 0.0549,
+      "euribor3m": -0.3078,
+      "nr.employed": -0.3547,
+      "y_binary": 1.0
+    }
+  },
+  "cross_euribor_contact": [
+    {
+      "euribor_regime": "Menengah (1.5%–3.5%)",
+      "contact_channel": "Seluler (Cellular)",
+      "total_contacts": 263,
+      "conversions": 120,
+      "conversion_rate_pct": 45.63
+    },
+    {
+      "euribor_regime": "Menengah (1.5%–3.5%)",
+      "contact_channel": "Telepon Tetap (Telephone)",
+      "total_contacts": 24,
+      "conversions": 7,
+      "conversion_rate_pct": 29.17
+    },
+    {
+      "euribor_regime": "Rendah (< 1.5%)",
+      "contact_channel": "Seluler (Cellular)",
+      "total_contacts": 11906,
+      "conversions": 2933,
+      "conversion_rate_pct": 24.63
+    },
+    {
+      "euribor_regime": "Rendah (< 1.5%)",
+      "contact_channel": "Telepon Tetap (Telephone)",
+      "total_contacts": 1310,
+      "conversions": 242,
+      "conversion_rate_pct": 18.47
+    },
+    {
+      "euribor_regime": "Tinggi (> 3.5%)",
+      "contact_channel": "Seluler (Cellular)",
+      "total_contacts": 13975,
+      "conversions": 800,
+      "conversion_rate_pct": 5.72
+    },
+    {
+      "euribor_regime": "Tinggi (> 3.5%)",
+      "contact_channel": "Telepon Tetap (Telephone)",
+      "total_contacts": 13710,
+      "conversions": 538,
+      "conversion_rate_pct": 3.92
+    }
+  ],
+  "cross_euribor_poutcome": [
+    {
+      "euribor_regime": "Menengah (1.5%–3.5%)",
+      "poutcome": "Belum Pernah (Nonexistent)",
+      "total_contacts": 265,
+      "conversions": 118,
+      "conversion_rate_pct": 44.53
+    },
+    {
+      "euribor_regime": "Menengah (1.5%–3.5%)",
+      "poutcome": "Gagal Sebelumnya (Failure)",
+      "total_contacts": 19,
+      "conversions": 7,
+      "conversion_rate_pct": 36.84
+    },
+    {
+      "euribor_regime": "Menengah (1.5%–3.5%)",
+      "poutcome": "Sukses Sebelumnya (Success)",
+      "total_contacts": 3,
+      "conversions": 2,
+      "conversion_rate_pct": 66.67
+    },
+    {
+      "euribor_regime": "Rendah (< 1.5%)",
+      "poutcome": "Belum Pernah (Nonexistent)",
+      "total_contacts": 8347,
+      "conversions": 1712,
+      "conversion_rate_pct": 20.51
+    },
+    {
+      "euribor_regime": "Rendah (< 1.5%)",
+      "poutcome": "Gagal Sebelumnya (Failure)",
+      "total_contacts": 3534,
+      "conversions": 574,
+      "conversion_rate_pct": 16.24
+    },
+    {
+      "euribor_regime": "Rendah (< 1.5%)",
+      "poutcome": "Sukses Sebelumnya (Success)",
+      "total_contacts": 1335,
+      "conversions": 889,
+      "conversion_rate_pct": 66.59
+    },
+    {
+      "euribor_regime": "Tinggi (> 3.5%)",
+      "poutcome": "Belum Pernah (Nonexistent)",
+      "total_contacts": 26951,
+      "conversions": 1311,
+      "conversion_rate_pct": 4.86
+    },
+    {
+      "euribor_regime": "Tinggi (> 3.5%)",
+      "poutcome": "Gagal Sebelumnya (Failure)",
+      "total_contacts": 699,
+      "conversions": 24,
+      "conversion_rate_pct": 3.43
+    },
+    {
+      "euribor_regime": "Tinggi (> 3.5%)",
+      "poutcome": "Sukses Sebelumnya (Success)",
+      "total_contacts": 35,
+      "conversions": 3,
+      "conversion_rate_pct": 8.57
+    }
+  ],
+  "logistic_regression": {
+    "in_sample_roc_auc": 0.7933,
+    "top_15_abs_standardized_drivers": [
+      {
+        "feature": "emp.var.rate",
+        "std_log_odds_coef": -2.2572,
+        "odds_ratio_per_1sd": 0.1046
+      },
+      {
+        "feature": "cons.price.idx",
+        "std_log_odds_coef": 1.1408,
+        "odds_ratio_per_1sd": 3.1291
+      },
+      {
+        "feature": "euribor3m",
+        "std_log_odds_coef": 0.417,
+        "odds_ratio_per_1sd": 1.5174
+      },
+      {
+        "feature": "nr.employed",
+        "std_log_odds_coef": 0.3872,
+        "odds_ratio_per_1sd": 1.4729
+      },
+      {
+        "feature": "contact_telephone",
+        "std_log_odds_coef": -0.3504,
+        "odds_ratio_per_1sd": 0.7044
+      },
+      {
+        "feature": "poutcome_success",
+        "std_log_odds_coef": 0.315,
+        "odds_ratio_per_1sd": 1.3703
+      },
+      {
+        "feature": "month_jun",
+        "std_log_odds_coef": -0.2012,
+        "odds_ratio_per_1sd": 0.8177
+      },
+      {
+        "feature": "month_may",
+        "std_log_odds_coef": -0.187,
+        "odds_ratio_per_1sd": 0.8294
+      },
+      {
+        "feature": "poutcome_nonexistent",
+        "std_log_odds_coef": 0.1745,
+        "odds_ratio_per_1sd": 1.1906
+      },
+      {
+        "feature": "month_mar",
+        "std_log_odds_coef": 0.1681,
+        "odds_ratio_per_1sd": 1.183
+      },
+      {
+        "feature": "month_aug",
+        "std_log_odds_coef": 0.1668,
+        "odds_ratio_per_1sd": 1.1815
+      },
+      {
+        "feature": "month_nov",
+        "std_log_odds_coef": -0.1333,
+        "odds_ratio_per_1sd": 0.8752
+      },
+      {
+        "feature": "cons.conf.idx",
+        "std_log_odds_coef": 0.1316,
+        "odds_ratio_per_1sd": 1.1407
+      },
+      {
+        "feature": "default_yes",
+        "std_log_odds_coef": -0.1268,
+        "odds_ratio_per_1sd": 0.8809
+      },
+      {
+        "feature": "campaign",
+        "std_log_odds_coef": -0.1262,
+        "odds_ratio_per_1sd": 0.8814
+      }
+    ]
+  }
+}

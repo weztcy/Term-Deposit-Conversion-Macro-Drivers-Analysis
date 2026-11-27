@@ -1,0 +1,348 @@
+table BankMarketing
+	lineageTag: fe1d1147-7944-4769-8fc3-b1674e35e927
+
+	column record_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0b470b99-5d30-4a52-b3fd-b75beff75c78
+		summarizeBy: none
+		sourceColumn: record_id
+
+	column age
+		dataType: int64
+		formatString: 0
+		lineageTag: e58e84db-d7eb-4108-8790-2c6111aa4194
+		summarizeBy: none
+		sourceColumn: age
+
+	column job
+		dataType: string
+		lineageTag: 9fde20f2-61fd-42ff-9c6b-ae1345e44078
+		summarizeBy: none
+		sourceColumn: job
+
+	column marital
+		dataType: string
+		lineageTag: b8bb29a4-c812-407e-905c-f2c089d04fde
+		summarizeBy: none
+		sourceColumn: marital
+
+	column education
+		dataType: string
+		lineageTag: e43531e7-39b7-4eaf-b285-2638e27539f0
+		summarizeBy: none
+		sourceColumn: education
+
+	column default
+		dataType: string
+		lineageTag: 01e0a6b2-357d-4b71-93f8-e90bcf9240b5
+		summarizeBy: none
+		sourceColumn: default
+
+	column housing
+		dataType: string
+		lineageTag: 3b786411-2eed-4c51-9fed-0f967c0dd24a
+		summarizeBy: none
+		sourceColumn: housing
+
+	column loan
+		dataType: string
+		lineageTag: 8c40ea0d-d59a-4238-b08a-e4f01af9c737
+		summarizeBy: none
+		sourceColumn: loan
+
+	column contact
+		dataType: string
+		lineageTag: 74f6814d-bbd2-4c45-9109-5209ef0e4e11
+		summarizeBy: none
+		sourceColumn: contact
+
+	column month
+		dataType: string
+		lineageTag: 70b0d02d-09f8-49c0-8e79-704e47a94682
+		summarizeBy: none
+		sourceColumn: month
+
+	column day_of_week
+		dataType: string
+		lineageTag: 26463254-60e6-4a9d-8b77-eaddefe99b56
+		summarizeBy: none
+		sourceColumn: day_of_week
+
+	column campaign
+		dataType: int64
+		formatString: 0
+		lineageTag: 467847c0-52b0-4da5-a5f2-9991e896f493
+		summarizeBy: none
+		sourceColumn: campaign
+
+	column pdays
+		dataType: int64
+		formatString: 0
+		lineageTag: 0d3b0609-42e5-49af-8f2f-0d4845495403
+		summarizeBy: none
+		sourceColumn: pdays
+
+	column previous
+		dataType: int64
+		formatString: 0
+		lineageTag: 212a6b20-251b-4250-b6c6-1a9e0f806c2a
+		summarizeBy: none
+		sourceColumn: previous
+
+	column poutcome
+		dataType: string
+		lineageTag: 4ede0ff0-4827-4f5b-b101-be4ffb3a888c
+		summarizeBy: none
+		sourceColumn: poutcome
+
+	column 'emp.var.rate'
+		dataType: double
+		formatString: 0.00
+		lineageTag: e8e2a5c2-82d8-4adc-852a-b55a6b6a94b5
+		summarizeBy: none
+		sourceColumn: emp.var.rate
+
+	column 'cons.price.idx'
+		dataType: double
+		formatString: 0.000
+		lineageTag: 373e5c72-2663-4c90-a566-3a5364dcf8ae
+		summarizeBy: none
+		sourceColumn: cons.price.idx
+
+	column 'cons.conf.idx'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 3b96937e-5a8a-4058-847f-3b9f7b203f45
+		summarizeBy: none
+		sourceColumn: cons.conf.idx
+
+	column euribor3m
+		dataType: double
+		formatString: 0.000
+		lineageTag: 5c9397cf-5dad-473e-b139-ad7fb33e12e0
+		summarizeBy: none
+		sourceColumn: euribor3m
+
+	column 'nr.employed'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 35ec0f25-4970-4c9d-8d2e-b434e45e53bd
+		summarizeBy: none
+		sourceColumn: nr.employed
+
+	column y
+		dataType: string
+		lineageTag: 2ab90438-c5c8-410a-a45c-a6e751fff0e9
+		summarizeBy: none
+		sourceColumn: y
+
+	column job_clean
+		dataType: string
+		lineageTag: 64aec502-9c01-4a77-a055-9e0975f09ede
+		summarizeBy: none
+		sourceColumn: job_clean
+
+	column pdays_clean
+		dataType: double
+		formatString: 0
+		lineageTag: 2ea126db-3d1b-4776-80fb-bf27cde9353a
+		summarizeBy: none
+		sourceColumn: pdays_clean
+
+	column was_previously_contacted
+		dataType: string
+		lineageTag: aba9a025-cacf-4171-ab21-3f7c02c5a05f
+		summarizeBy: none
+		sourceColumn: was_previously_contacted
+
+	column is_exact_duplicate_profile
+		dataType: boolean
+		lineageTag: 1a6c327c-14f2-4834-bde7-e7af06cfbbe5
+		summarizeBy: none
+		sourceColumn: is_exact_duplicate_profile
+
+	column duplicate_profile_count
+		dataType: int64
+		lineageTag: 781949da-72a5-49b0-843b-91c3854df69b
+		summarizeBy: none
+		sourceColumn: duplicate_profile_count
+
+	column unknown_field_count
+		dataType: int64
+		lineageTag: 1b50fce7-a806-476f-8019-526094d1d3af
+		summarizeBy: none
+		sourceColumn: unknown_field_count
+
+	column y_binary
+		dataType: int64
+		formatString: 0
+		lineageTag: 93d0e445-84ef-4cea-8bfc-b5aa07fc94e7
+		summarizeBy: none
+		sourceColumn: y_binary
+
+	column target_status
+		dataType: string
+		lineageTag: aa9c3d30-b8b4-48c6-a570-c7ce587c28c4
+		summarizeBy: none
+		sourceColumn: target_status
+
+	column campaign_block_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 7ca04d24-c6a2-4a2a-9777-4cd0c39c13c1
+		summarizeBy: none
+		sourceColumn: campaign_block_id
+
+	column campaign_wave
+		dataType: string
+		lineageTag: 7603302e-d907-47b0-85e5-24360745f2b8
+		summarizeBy: none
+		sourceColumn: campaign_wave
+		sortByColumn: wave_order
+
+	column wave_order
+		dataType: int64
+		lineageTag: 71d31ddd-99b1-4e84-bcf0-52763becd4d6
+		summarizeBy: none
+		sourceColumn: wave_order
+
+	column month_order
+		dataType: int64
+		lineageTag: a2cd8229-9bd0-4e3e-9049-e4f763af11c7
+		summarizeBy: none
+		sourceColumn: month_order
+
+	column month_label
+		dataType: string
+		lineageTag: 13877c25-3f15-4079-a91c-9ec0181c6e80
+		summarizeBy: none
+		sourceColumn: month_label
+		sortByColumn: month_order
+
+	column block_label
+		dataType: string
+		lineageTag: 8dc4dd34-4a44-4c4e-9204-b3c270ee72a7
+		summarizeBy: none
+		sourceColumn: block_label
+		sortByColumn: campaign_block_id
+
+	column day_order
+		dataType: int64
+		lineageTag: 0fbf2f56-5ee7-45a7-b063-b7600d8dcc20
+		summarizeBy: none
+		sourceColumn: day_order
+
+	column day_label
+		dataType: string
+		lineageTag: a286cdea-f506-4861-852d-4adde9c0a02f
+		summarizeBy: none
+		sourceColumn: day_label
+		sortByColumn: day_order
+
+	column age_group
+		dataType: string
+		lineageTag: e23d4abc-1721-4390-bd3a-ebb8836cde15
+		summarizeBy: none
+		sourceColumn: age_group
+		sortByColumn: age_group_order
+
+	column job_label
+		dataType: string
+		lineageTag: 1bc5f45b-4580-4634-8553-407f55c213a7
+		summarizeBy: none
+		sourceColumn: job_label
+
+	column education_label
+		dataType: string
+		lineageTag: c3e24c00-bd8c-4b06-828c-d5734f9b2156
+		summarizeBy: none
+		sourceColumn: education_label
+
+	column marital_label
+		dataType: string
+		lineageTag: 50fa4b3b-4005-4bd9-b9cc-278e66e72eec
+		summarizeBy: none
+		sourceColumn: marital_label
+
+	column contact_label
+		dataType: string
+		lineageTag: f95435c6-fdeb-440a-8ca3-81e42706a9f5
+		summarizeBy: none
+		sourceColumn: contact_label
+
+	column poutcome_label
+		dataType: string
+		lineageTag: 486ba5cd-f58e-459c-b037-0fe2b62d2080
+		summarizeBy: none
+		sourceColumn: poutcome_label
+
+	column campaign_band
+		dataType: string
+		lineageTag: f07ef990-16c6-451f-9fb1-376b5da1a0b6
+		summarizeBy: none
+		sourceColumn: campaign_band
+		sortByColumn: campaign_band_order
+
+	column pdays_band
+		dataType: string
+		lineageTag: ef97677f-15bc-478d-aa9c-672d30601ba0
+		summarizeBy: none
+		sourceColumn: pdays_band
+
+	column euribor_regime
+		dataType: string
+		lineageTag: ba3e440a-f30c-48b7-865f-989b21571105
+		summarizeBy: none
+		sourceColumn: euribor_regime
+		sortByColumn: euribor_regime_order
+
+	column emp_var_regime
+		dataType: string
+		lineageTag: daf44fb4-cd44-4dd0-bcaf-9b140d487848
+		summarizeBy: none
+		sourceColumn: emp_var_regime
+
+	column loan_profile
+		dataType: string
+		lineageTag: b7cf1f0a-0110-4dc0-9a1a-ba93f384eaed
+		summarizeBy: none
+		sourceColumn: loan_profile
+
+	column age_group_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: dc01c831-b04c-4581-8f09-028b12594e35
+		summarizeBy: none
+		sourceColumn: age_group_order
+
+	column campaign_band_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 50497235-869c-45b9-b2b4-84ef4a88e254
+		summarizeBy: none
+		sourceColumn: campaign_band_order
+
+	column euribor_regime_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c3065739-c38d-406b-92b6-aa9300e3eac1
+		summarizeBy: none
+		sourceColumn: euribor_regime_order
+
+	partition BankMarketing = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("c:\Users\Dimas\Documents\Business_Intelligence_Datasets\03. Power BI\18_Term Deposit Conversion & Macro Drivers Analysis\dataset\bank_marketing_transformed.csv"), [Delimiter=",", Columns=48, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"record_id", Int64.Type}, {"age", Int64.Type}, {"job", type text}, {"marital", type text}, {"education", type text}, {"default", type text}, {"housing", type text}, {"loan", type text}, {"contact", type text}, {"month", type text}, {"day_of_week", type text}, {"campaign", Int64.Type}, {"pdays", Int64.Type}, {"previous", Int64.Type}, {"poutcome", type text}, {"emp.var.rate", type number}, {"cons.price.idx", type number}, {"cons.conf.idx", type number}, {"euribor3m", type number}, {"nr.employed", type number}, {"y", type text}, {"job_clean", type text}, {"pdays_clean", type number}, {"was_previously_contacted", type text}, {"is_exact_duplicate_profile", type logical}, {"duplicate_profile_count", Int64.Type}, {"unknown_field_count", Int64.Type}, {"y_binary", Int64.Type}, {"target_status", type text}, {"campaign_block_id", Int64.Type}, {"campaign_wave", type text}, {"wave_order", Int64.Type}, {"month_order", Int64.Type}, {"month_label", type text}, {"block_label", type text}, {"day_order", Int64.Type}, {"day_label", type text}, {"age_group", type text}, {"job_label", type text}, {"education_label", type text}, {"marital_label", type text}, {"contact_label", type text}, {"poutcome_label", type text}, {"campaign_band", type text}, {"pdays_band", type text}, {"euribor_regime", type text}, {"emp_var_regime", type text}, {"loan_profile", type text}}, "en-US"),
+				    AddAgeOrder = Table.AddColumn(ChangedTypes, "age_group_order", each if [age_group] = "< 25" then 1 else if [age_group] = "25–34" then 2 else if [age_group] = "35–44" then 3 else if [age_group] = "45–54" then 4 else if [age_group] = "55–64" then 5 else if [age_group] = "65+" then 6 else 99, Int64.Type),
+				    AddCampOrder = Table.AddColumn(AddAgeOrder, "campaign_band_order", each if [campaign_band] = "1 Kali" then 1 else if [campaign_band] = "2 Kali" then 2 else if [campaign_band] = "3 Kali" then 3 else if [campaign_band] = "4–5 Kali" then 4 else if [campaign_band] = "6–10 Kali" then 5 else if [campaign_band] = "> 10 Kali" then 6 else 99, Int64.Type),
+				    AddEurOrder = Table.AddColumn(AddCampOrder, "euribor_regime_order", each if [euribor_regime] = "Rendah (< 1.5%)" then 1 else if [euribor_regime] = "Menengah (1.5%–3.5%)" then 2 else if [euribor_regime] = "Tinggi (> 3.5%)" then 3 else 99, Int64.Type)
+				in
+				    AddEurOrder
+

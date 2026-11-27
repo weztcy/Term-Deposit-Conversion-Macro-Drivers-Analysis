@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "TermDepositAnalysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2cb1e2ef-3cf0-4e7d-9f99-208323caa349"
+  }
+}

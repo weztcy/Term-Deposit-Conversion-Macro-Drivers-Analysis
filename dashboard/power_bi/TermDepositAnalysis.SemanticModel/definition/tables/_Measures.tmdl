@@ -1,0 +1,54 @@
+table _Measures
+	lineageTag: 48be1d20-29bd-42c2-b514-434debd8a395
+
+	measure 'Total Contacts' = COUNTROWS(BankMarketing)
+		formatString: #,0
+		lineageTag: 8f9276a4-16a6-4310-b6fd-d39aa5fe1c58
+
+	measure 'Total Conversions' = SUM(BankMarketing[y_binary])
+		formatString: #,0
+		lineageTag: 2245db08-0536-4552-a33d-f4f0fd5f3280
+
+	measure 'Conversion Rate' = DIVIDE([Total Conversions], [Total Contacts], 0)
+		formatString: 0.00%
+		lineageTag: 66fe661b-0c20-46b2-8e04-bd5538c4d770
+
+	measure 'Baseline Conversion Rate' = CALCULATE([Conversion Rate], ALL(BankMarketing))
+		formatString: 0.00%
+		lineageTag: 5eda3336-5fa4-40e9-aa29-872f3aa0f8b2
+
+	measure 'Lift vs Baseline' = DIVIDE([Conversion Rate], [Baseline Conversion Rate], 0)
+		formatString: 0.00"x"
+		lineageTag: 9512bbed-2880-4d1e-b5ae-91fea5bda2cd
+
+	measure 'Avg Campaign Calls' = AVERAGE(BankMarketing[campaign])
+		formatString: 0.00
+		lineageTag: 658a4170-824f-42d5-a5ba-230218f5a944
+
+	measure 'Avg Euribor 3M' = AVERAGE(BankMarketing[euribor3m])
+		formatString: 0.00"%"
+		lineageTag: d6d1ccfe-96c1-48a2-b5d8-048d371358c5
+
+	measure 'Previously Contacted Pct' = DIVIDE(CALCULATE(COUNTROWS(BankMarketing), BankMarketing[was_previously_contacted] = "Yes"), [Total Contacts], 0)
+		formatString: 0.00%
+		lineageTag: 97d507d7-f9ac-4d43-8f97-9c604c9e238b
+
+	measure 'Share of Conversions' = DIVIDE([Total Conversions], CALCULATE([Total Conversions], ALL(BankMarketing)), 0)
+		formatString: 0.0%
+		lineageTag: 9112fb3c-ce4d-4a7c-acdb-6bc55ba39d6d
+
+	column Dummy
+		dataType: int64
+		isHidden
+		lineageTag: c0ce8f49-1266-47c8-b613-5ccdaf9ca394
+		summarizeBy: none
+		sourceColumn: Dummy
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Dummy = Int64.Type], {})
+				in
+				    Source
+
