@@ -4,7 +4,7 @@ for the Bank Direct Marketing Campaigns dataset.
 Outputs:
 - dataset/bank_marketing_cleaned.csv
 - dataset/bank_marketing_transformed.csv
-- script/analysis_metrics.json (verified metrics for reporting and Power BI DAX validation)
+- scripts/analysis_metrics.json (verified metrics for reporting and Power BI DAX validation)
 """
 
 from __future__ import annotations

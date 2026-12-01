@@ -34,8 +34,8 @@ The project starts from a single flat CSV dataset ([`bank-direct-marketing-campa
 | Dataset | Source | Coverage / Grain | Rows | Columns | Format |
 | :--- | :--- | :--- | ---: | ---: | :--- |
 | [`bank-direct-marketing-campaigns.csv`](dataset/bank-direct-marketing-campaigns.csv) | Bank Direct Marketing Campaigns (raw source) | 1 row = 1 campaign contact across 10 months (`mar`–`dec`, 26 sequential blocks) and 5 weekdays | 41,188 | 20 | CSV |
-| [`bank_marketing_cleaned.csv`](dataset/bank_marketing_cleaned.csv) | Output of Stage 4 cleaning in [`01_bank_marketing_analysis.py`](script/01_bank_marketing_analysis.py) | Preserves all raw rows with surrogate key `record_id`, cleaned `pdays_clean`, and duplicate/unknown audit flags | 41,188 | 27 | CSV |
-| [`bank_marketing_transformed.csv`](dataset/bank_marketing_transformed.csv) | Output of Stage 5 transformation in [`01_bank_marketing_analysis.py`](script/01_bank_marketing_analysis.py) | Analytical fact table adding `y_binary`, `campaign_block_id`, `campaign_wave`, binned bands, macro regimes, and UI labels | 41,188 | 48 | CSV |
+| [`bank_marketing_cleaned.csv`](dataset/bank_marketing_cleaned.csv) | Output of Stage 4 cleaning in [`01_bank_marketing_analysis.py`](scripts/01_bank_marketing_analysis.py) | Preserves all raw rows with surrogate key `record_id`, cleaned `pdays_clean`, and duplicate/unknown audit flags | 41,188 | 27 | CSV |
+| [`bank_marketing_transformed.csv`](dataset/bank_marketing_transformed.csv) | Output of Stage 5 transformation in [`01_bank_marketing_analysis.py`](scripts/01_bank_marketing_analysis.py) | Analytical fact table adding `y_binary`, `campaign_block_id`, `campaign_wave`, binned bands, macro regimes, and UI labels | 41,188 | 48 | CSV |
 
 ## Tech Stack
 
@@ -50,7 +50,7 @@ The project starts from a single flat CSV dataset ([`bank-direct-marketing-campa
 
 ## Analytical Workflow
 
-All ten standard Data Analytics workflow stages were executed sequentially and verified against [`script/analysis_metrics.json`](script/analysis_metrics.json). Detailed stage reports are stored in [`reports/`](reports/).
+All ten standard Data Analytics workflow stages were executed sequentially and verified against [`scripts/analysis_metrics.json`](scripts/analysis_metrics.json). Detailed stage reports are stored in [`reports/`](reports/).
 
 | No. | Workflow | Status | Documentation |
 | :---: | :--- | :--- | :--- |
@@ -67,7 +67,7 @@ All ten standard Data Analytics workflow stages were executed sequentially and v
 
 ## Data Cleaning
 
-Data cleaning was performed in [`script/01_bank_marketing_analysis.py`](script/01_bank_marketing_analysis.py) without modifying [`bank-direct-marketing-campaigns.csv`](dataset/bank-direct-marketing-campaigns.csv), preserving all **41,188** contact records while resolving sentinel distortion, missing primary keys, and text token inconsistencies.
+Data cleaning was performed in [`scripts/01_bank_marketing_analysis.py`](scripts/01_bank_marketing_analysis.py) without modifying [`bank-direct-marketing-campaigns.csv`](dataset/bank-direct-marketing-campaigns.csv), preserving all **41,188** contact records while resolving sentinel distortion, missing primary keys, and text token inconsistencies.
 
 | Rule ID | Target Column(s) | Cleaning Action | Rows / Cells Affected | Rationale |
 | :--- | :--- | :--- | ---: | :--- |
@@ -102,7 +102,7 @@ Stage 5 engineered **21** derived analytical and UI-ready columns in [`bank_mark
 
 ## Statistical Analysis
 
-Hypothesis testing and multivariate modeling in [`script/01_bank_marketing_analysis.py`](script/01_bank_marketing_analysis.py) quantified association strength, checked robustness against exact duplicate profiles (`11.27%` full vs `11.67%` deduplicated), and isolated multicollinearity across macroeconomic indicators.
+Hypothesis testing and multivariate modeling in [`scripts/01_bank_marketing_analysis.py`](scripts/01_bank_marketing_analysis.py) quantified association strength, checked robustness against exact duplicate profiles (`11.27%` full vs `11.67%` deduplicated), and isolated multicollinearity across macroeconomic indicators.
 
 | Variable / Test | Statistical Metric | Observed Result | p-value | Analytical Interpretation |
 | :--- | :--- | ---: | ---: | :--- |
@@ -115,7 +115,7 @@ Hypothesis testing and multivariate modeling in [`script/01_bank_marketing_analy
 | Standardized L2 Logistic Regression | In-sample ROC-AUC | `0.7933` | — | Strong multi-feature ranking discrimination (`emp.var.rate` coef `-2.2572`, `contact_telephone` `-0.3504`) |
 
 ```python
-# Standardized L2 Logistic Regression & Wilson 95% CI verification (script/01_bank_marketing_analysis.py)
+# Standardized L2 Logistic Regression & Wilson 95% CI verification (scripts/01_bank_marketing_analysis.py)
 X_scaled = StandardScaler().fit_transform(pd.concat([df[model_features], pd.get_dummies(df[cat_model_cols], drop_first=True, dtype=float)], axis=1))
 clf = LogisticRegression(max_iter=1000, C=1.0, solver="lbfgs").fit(X_scaled, df["y_binary"])
 auc = roc_auc_score(df["y_binary"], clf.predict_proba(X_scaled)[:, 1])  # Observed: 0.7933
@@ -163,7 +163,7 @@ The dashboard follows a structured four-row visual hierarchy: Row 1 pairs the re
 
 **Deliverable & Access Links:**
 - **Power BI Project Source:** [TermDepositAnalysis.pbip](dashboard/power_bi/TermDepositAnalysis.pbip)
-- **Semantic Model & Measures:** [_Measures.tmdl](dashboard/power_bi/TermDepositAnalysis.SemanticModel/definition/tables/_Measures.tmdl) and [dax_and_power_query_definitions.md](script/dax_and_power_query_definitions.md)
+- **Semantic Model & Measures:** [_Measures.tmdl](dashboard/power_bi/TermDepositAnalysis.SemanticModel/definition/tables/_Measures.tmdl) and [dax_and_power_query_definitions.md](scripts/dax_and_power_query_definitions.md)
 
 ## Data Visualizations
 
@@ -314,9 +314,9 @@ Both the Python analytical pipeline and the native Power BI project can be repro
    ```
 3. **Run the Profiling, Cleaning, Transformation & Statistical Script:**
    ```powershell
-   python script/01_bank_marketing_analysis.py
+   python scripts/01_bank_marketing_analysis.py
    ```
-   This regenerates [`dataset/bank_marketing_cleaned.csv`](dataset/bank_marketing_cleaned.csv), [`dataset/bank_marketing_transformed.csv`](dataset/bank_marketing_transformed.csv), and [`script/analysis_metrics.json`](script/analysis_metrics.json).
+   This regenerates [`dataset/bank_marketing_cleaned.csv`](dataset/bank_marketing_cleaned.csv), [`dataset/bank_marketing_transformed.csv`](dataset/bank_marketing_transformed.csv), and [`scripts/analysis_metrics.json`](scripts/analysis_metrics.json).
 4. **Open & Refresh the Native Power BI Project:**
    - Open [`dashboard/power_bi/TermDepositAnalysis.pbip`](dashboard/power_bi/TermDepositAnalysis.pbip) in **Microsoft Power BI Desktop**.
    - If your local repository path differs from the original data-source path in Power Query M, update the `File.Contents(...)` path in **Transform Data > Data Source Settings** to point to your local `dataset/bank_marketing_transformed.csv`, then click **Refresh**.
